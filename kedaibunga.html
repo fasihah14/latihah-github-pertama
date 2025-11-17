@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kedai Bunga</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      background-color: white;
+      padding: 20px;
+      box-shadow: 0 0 10px #ccc;
+      margin-top: 20px;
+    }
+
+    .banner {
+      background-color: pink;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .order-form {
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select {
+      width: 100%;
+      padding: 5px;
+      margin-top: 5px;
+    }
+
+    input[type="radio"] {
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      margin-right: 10px;
+    }
+
+    .jenis-bunga {
+      margin-top: 30px;
+    }
+
+    .jenis-bunga ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="banner">
+  <img src="C:\Users\akmlr\OneDrive\Desktop\kpd1033\banner.pdf" alt="Banner Kedai Bunga" style="width: 100%; height: auto;">
+</div>
+
+	
+      <h1>Kedai Bunga</h1>
+    </div>
+
+    <form class="order-form">
+      <h2>Tempah Bunga:</h2>
+      
+      <label>Nama Pelanggan:</label>
+      <input type="text" name="nama" required>
+
+      <label>Alamat:</label>
+      <input type="text" name="alamat" required>
+
+      <label>E-mel:</label>
+      <input type="email" name="emel" required>
+
+      <label>Bayaran:</label><br>
+      <input type="radio" name="bayaran" value="Tunai" checked> Tunai
+      <input type="radio" name="bayaran" value="Online"> Online
+
+      <br><br>
+      <label>Jenis Order:</label>
+      <select name="jenis_order">
+        <option value="Biasa">Biasa</option>
+        <option value="VIP">VIP</option>
+      </select>
+
+      <br><br>
+      <button type="submit">Hantar</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <div class="jenis-bunga">
+      <h3>5 Jenis Bunga:</h3>
+      <ul>
+        <li>Bunga Ros</li>
+        <li>Bunga Baby breath</li>
+        <li>Bunga Mawar</li>
+        <li>Bunga Teratai</li>
+        <li>Bunga Matahari</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
